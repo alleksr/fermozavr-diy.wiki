@@ -1,6 +1,6 @@
 # Readings and decisions
 
-[Русский](measurements.md) · [Documentation](README.en.md)
+[Русский](measurements) · [Documentation](README.en)
 
 The station stores submitted readings in SQLite with their observation time, node, sensor instance, and quantity. A row with the same node, sensor instance, quantity, and time updates the existing record. Experiment notes help preserve measurement context.
 
